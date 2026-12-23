@@ -1,0 +1,12 @@
+
+.env*
+*.pem
+*.key
+*key*.txt
+venv/
+.venv/
+__pycache__/
+data/
+*.log
+*.zip
+.DS_Store
